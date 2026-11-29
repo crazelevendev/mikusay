@@ -1,0 +1,5 @@
+CompileFlags:
+  Add:
+    - -xc
+    - "-IC:\\Users\\craz\\w64devkit\\include"
+    - --target=x86_64-w64-mingw32

@@ -1,21 +1,38 @@
 #include <stdio.h>
-#include <string.h>
 
-char* omg = "  ________________________\n"" /                        \\\n"" |	OMG IT MIGU !     |\n"" \\                        /\n""  ------------------------\n""      	     \\\n""      	      \\\n""               \\   {^>-------,<<^\\\n""                \\  /::::::::`=\\¨::\\\n""       	          . :|  \\|  \\::\\: :\\\n""                 / \\:| > ` < \\:|\\:: |\n""             	{::|/ \\  ◹.   \\| \\ :|\n""              	\\.`|   `````````  \\.|\n""              	 \\`|               \\|\n""              	  \\|                `\n""              	   `\n";
-char* greet = "  ________________________\n"" /                        \\\n"" |      Hello, user !     |\n"" \\                        /\n""  ------------------------\n""      	     \\\n""      	      \\\n""               \\   {^>-------,<<^\\\n""                \\  /::::::::`=\\¨::\\\n""       	          . :|  \\|  \\::\\: :\\\n""                 / \\:| > ` < \\:|\\:: |\n""             	{::|/ \\  ◹.   \\| \\ :|\n""              	\\.`|   `````````  \\.|\n""              	 \\`|               \\|\n""              	  \\|                `\n""              	   `\n";
+char *top = "  ________________________\n"
+            " /                        \\\n";
+
+char *text = " |	OMG IT MIGU !     |\n";
+
+char *bottom = " \\                        /\n"
+               "  ------------------------\n"
+               "      	     \\\n"
+               "      	      \\\n"
+               "               \\   {^>-------,<<^\\\n"
+               "                \\  /::::::::`=\\¨::\\\n"
+               "       	          . :|  \\|  \\::\\: :\\\n"
+               "                 / \\:| > ` < \\:|\\:: |\n"
+               "             	{::|/ \\  ◹.   \\| \\ :|\n"
+               "              	\\.`|   `````````  \\.|\n"
+               "              	 \\`|               \\|\n"
+               "              	  \\|                `\n"
+               "              	   `\n";
+
+void mikusay();
 
 int main(int argc, char **argv) {
-//	printf("%d args, args : \n", argc);
-//	for (int i = 0; i < argc; i++) {
-//		printf("\t arg %d : %s\n", i, argv[i]);
-//	}
-//	printf("\n\n");
-	if (argc > 1) {
-		if (!strcmp(argv[1], "omg")){
-			printf("%s", omg);
-			return 0;
-		}
-	}
-	printf("%s", greet);
-	return 0;
+  //	printf("%d args, args : \n", argc);
+  //	for (int i = 0; i < argc; i++) {
+  //		printf("\t arg %d : %s\n", i, argv[i]);
+  //	}
+  //	printf("\n\n");
+  mikusay();
+  return 0;
+}
+
+void mikusay() {
+  printf("%s", top);
+  printf("%s", text);
+  printf("%s", bottom);
 }
