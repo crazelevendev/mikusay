@@ -39,9 +39,11 @@ int main(int argc, char **argv) {
   //	printf("\n\n");
   // format_string(sentence, "     OMG IT MIGU !      ",  PRINTABLE_SPACE,
   // MARGIN);
-  format_string("OMG IT MIGU !", PRINTABLE_SPACE, MARGIN);
-  (void)argc;
-  (void)argv;
+  if (argc != 2) {
+    format_string("OMG IT MIGU !", PRINTABLE_SPACE, MARGIN);
+  } else {
+    format_string(argv[1], PRINTABLE_SPACE, MARGIN);
+  }
   miku_say(sentence);
   return 0;
 }
